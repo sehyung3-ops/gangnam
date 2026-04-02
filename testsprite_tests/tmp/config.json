@@ -1,0 +1,18 @@
+{
+  "status": "commited",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:3000",
+  "executionArgs": {
+    "projectName": "k-project",
+    "projectPath": "c:\\k-project",
+    "testIds": [],
+    "additionalInstruction": "",
+    "serverMode": "production",
+    "envs": {
+      "API_KEY": "sk-user-nD4pybYsrEgMTLolTV9cd9LzZ8BWHQQrvGUQft2GhKhr6EM2IKXmzq7E5nhj0DcNhgZFjT7zS3gYCKKs0JW7g2Yr70gSIrAM2IYgpYIl-Yc7Q1MRk4fn8e2NuJWqXbWVdm0"
+    }
+  },
+  "serverPort": 54064,
+  "proxy": "http://f38cbf7d-17f9-41d3-a2af-cd4096b1917b:iUyxWUq1RAmv8glB4bedfz4wcKMPzDJK@tun.testsprite.com:8080"
+}

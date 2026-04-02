@@ -1,0 +1,13 @@
+Proxy port: 54066
+
+[1m[32mRunning tests...[0m [32mThis process may take anywhere from several minutes up to 15 minutes to complete.[0m
+
+[1mPlease ensure:[0m
+• Your local servers are running and reachable
+• Your internet connection remains stable throughout the process
+
+Tunnel started successfully! Proxy URL: http://f38cbf7d-17f9-41d3-a2af-cd4096b1917b:iUyxWUq1RAmv8glB4bedfz4wcKMPzDJK@tun.testsprite.com:8080
+Test execution completed.
+Execution lock released.
+
+Server will remain active for 1 hour. Press Ctrl+C to exit early.

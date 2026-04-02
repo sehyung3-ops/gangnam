@@ -1,0 +1,41 @@
+version: "2"
+type: frontend
+tech_stack:
+  - TypeScript
+  - Next.js (App Router)
+  - Mantine UI v7
+routes:
+  - path: /
+    file: app/page.tsx
+    auth_required: false
+    description: Main dashboard featuring Work, Exercise, and Info tabs
+features:
+  - name: Work Tab
+    description: Displays Pomodoro timer, SWOT analysis, and user study level.
+    files:
+      - app/page.tsx
+    entry_route: /
+    user_interactions:
+      - Click the Work (Triangle) tab in the bottom navigation.
+    api_calls: []
+    auth_required: false
+  - name: Exercise Tab
+    description: Displays routine creation UI.
+    files:
+      - app/page.tsx
+    entry_route: /
+    user_interactions:
+      - Click the Exercise (Circle) tab in the bottom navigation.
+      - Click "루틴 생성하기" button.
+    api_calls: []
+    auth_required: false
+  - name: Info Tab
+    description: Displays campus information, schedules, and dining menus.
+    files:
+      - app/page.tsx
+    entry_route: /
+    user_interactions:
+      - Click the Info (Star) tab in the bottom navigation.
+    api_calls: []
+    auth_required: false
+known_limitations: []

@@ -1,0 +1,5 @@
+[31mTest execution failed:[0m Error: Tests are running. Please wait for it to complete or remove the lock file:  c:\k-project\testsprite_tests\tmp\execution.lock
+    at file:///C:/Users/sehyung/AppData/Local/npm-cache/_npx/8ddf6bea01b2519d/node_modules/@testsprite/testsprite-mcp/dist/index.js:143343:23
+    at Command.<anonymous> (file:///C:/Users/sehyung/AppData/Local/npm-cache/_npx/8ddf6bea01b2519d/node_modules/@testsprite/testsprite-mcp/dist/index.js:148657:15)
+    at async Command.parseAsync (file:///C:/Users/sehyung/AppData/Local/npm-cache/_npx/8ddf6bea01b2519d/node_modules/@testsprite/testsprite-mcp/dist/index.js:146917:6)
+    at async main (file:///C:/Users/sehyung/AppData/Local/npm-cache/_npx/8ddf6bea01b2519d/node_modules/@testsprite/testsprite-mcp/dist/index.js:148877:9)

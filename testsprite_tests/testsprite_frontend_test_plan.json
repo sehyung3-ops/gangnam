@@ -1,0 +1,419 @@
+[
+  {
+    "id": "TC001",
+    "title": "Work tab loads and shows primary content",
+    "description": "Verifies the Work tab can be opened and its key widgets are displayed.",
+    "category": "Work Tab",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Pomodoro timer is displayed."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify SWOT analysis content is displayed."
+      }
+    ]
+  },
+  {
+    "id": "TC002",
+    "title": "Start Pomodoro and observe countdown progresses",
+    "description": "Verifies starting the Pomodoro results in a visibly progressing countdown.",
+    "category": "Work Tab",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Start a Pomodoro timer."
+      },
+      {
+        "type": "action",
+        "description": "Wait for 3 seconds."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the timer value has decreased compared to when it started."
+      }
+    ]
+  },
+  {
+    "id": "TC003",
+    "title": "Pomodoro resets after switching tabs away and back",
+    "description": "Verifies Pomodoro state is lost and timer resets when leaving Work tab and returning.",
+    "category": "Work Tab",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Start a Pomodoro timer."
+      },
+      {
+        "type": "action",
+        "description": "Wait for 2 seconds."
+      },
+      {
+        "type": "action",
+        "description": "Click the Exercise (Circle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Pomodoro timer is reset to its initial state rather than continuing."
+      }
+    ]
+  },
+  {
+    "id": "TC004",
+    "title": "Work tab handles very long SWOT content without breaking layout",
+    "description": "Verifies long SWOT titles/content remain usable within the mobile viewport without horizontal scrolling or layout breakage.",
+    "category": "Work Tab",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Scroll within the Work view to the SWOT content area."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the SWOT card content is readable within the viewport without requiring horizontal scrolling."
+      }
+    ]
+  },
+  {
+    "id": "TC005",
+    "title": "Work tab can be re-opened repeatedly without UI degradation",
+    "description": "Verifies repeated tab switching does not break Work tab rendering or remove core widgets.",
+    "category": "Work Tab",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the Info (Star) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the Exercise (Circle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the Pomodoro timer is displayed."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify SWOT analysis content is displayed."
+      }
+    ]
+  },
+  {
+    "id": "TC006",
+    "title": "Exercise tab routine creation adds a new routine to the list",
+    "description": "Verifies creating a routine end-to-end results in the new routine appearing in the routine list.",
+    "category": "Exercise Tab",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Exercise (Circle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the routine creation button."
+      },
+      {
+        "type": "action",
+        "description": "Fill Routine A into the routine name field."
+      },
+      {
+        "type": "action",
+        "description": "Fill a short valid description into the routine details field."
+      },
+      {
+        "type": "action",
+        "description": "Submit the routine creation form."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify Routine A appears in the routine list."
+      }
+    ]
+  },
+  {
+    "id": "TC007",
+    "title": "Exercise routine creation shows validation when required fields are empty",
+    "description": "Verifies submitting the routine form with missing required fields shows a validation error and does not create an item.",
+    "category": "Exercise Tab",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Exercise (Circle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the routine creation button."
+      },
+      {
+        "type": "action",
+        "description": "Submit the routine creation form."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify a validation error is visible."
+      }
+    ]
+  },
+  {
+    "id": "TC008",
+    "title": "Exercise tab handles extremely long routine text without overflow",
+    "description": "Verifies long routine names or details do not break the list layout within the mobile viewport.",
+    "category": "Exercise Tab",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Exercise (Circle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the routine creation button."
+      },
+      {
+        "type": "action",
+        "description": "Fill an extremely long routine name into the routine name field."
+      },
+      {
+        "type": "action",
+        "description": "Fill a very long multi-step routine description into the routine details field."
+      },
+      {
+        "type": "action",
+        "description": "Submit the routine creation form."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the newly created routine is displayed without requiring horizontal scrolling."
+      }
+    ]
+  },
+  {
+    "id": "TC009",
+    "title": "Exercise tab list remains visible after creating multiple routines",
+    "description": "Verifies the list can contain multiple entries and remains usable after repeated creation.",
+    "category": "Exercise Tab",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Exercise (Circle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the routine creation button."
+      },
+      {
+        "type": "action",
+        "description": "Fill Routine B into the routine name field."
+      },
+      {
+        "type": "action",
+        "description": "Fill a short valid description into the routine details field."
+      },
+      {
+        "type": "action",
+        "description": "Submit the routine creation form."
+      },
+      {
+        "type": "action",
+        "description": "Click the routine creation button."
+      },
+      {
+        "type": "action",
+        "description": "Fill Routine C into the routine name field."
+      },
+      {
+        "type": "action",
+        "description": "Fill a short valid description into the routine details field."
+      },
+      {
+        "type": "action",
+        "description": "Submit the routine creation form."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify both Routine B and Routine C appear in the routine list."
+      }
+    ]
+  },
+  {
+    "id": "TC010",
+    "title": "Info tab loads and displays campus information content",
+    "description": "Verifies the Info tab opens and shows campus information such as schedules/menus.",
+    "category": "Info Tab",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Info (Star) tab in the bottom navigation."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify campus information content is displayed."
+      }
+    ]
+  },
+  {
+    "id": "TC011",
+    "title": "Info tab browsing remains within mobile viewport without horizontal scrolling",
+    "description": "Verifies variable-length campus information renders responsively within the fixed mobile viewport.",
+    "category": "Info Tab",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Info (Star) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Scroll through the Info content."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the content remains readable within the viewport without requiring horizontal scrolling."
+      }
+    ]
+  },
+  {
+    "id": "TC012",
+    "title": "Info tab long entry content remains readable when opened",
+    "description": "Verifies opening a long schedule/menu entry does not cause overflow or unreadable layout.",
+    "category": "Info Tab",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Info (Star) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Open a schedule or menu entry."
+      },
+      {
+        "type": "action",
+        "description": "Scroll within the opened entry content."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the opened entry content remains readable without requiring horizontal scrolling."
+      }
+    ]
+  },
+  {
+    "id": "TC013",
+    "title": "Info tab can be switched away from and back without losing basic rendering",
+    "description": "Verifies tab switching does not break Info tab content rendering.",
+    "category": "Info Tab",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click the Info (Star) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the Work (Triangle) tab in the bottom navigation."
+      },
+      {
+        "type": "action",
+        "description": "Click the Info (Star) tab in the bottom navigation."
+      },
+      {
+        "type": "assertion",
+        "description": "Verify campus information content is displayed."
+      }
+    ]
+  }
+]
